@@ -62,5 +62,6 @@ Cursor では skill 名に名前空間が付かないため、他のプラグイ
 3. 資産変更時は README インデックス + CHANGELOG + plugin.json version を同時更新
 4. 重複禁止 (superpowers/aidd/estimate/stdd と重複する機能は作らずポインタのみ)
 5. 受動ドキュメント禁止 (知見は skills=自動トリガ か hooks=強制 に置く)
+6. ローカルの絶対パスを書かない (コミットするファイルにローカルの絶対パス (`/Users/<名前>/` など) を書かない。公開リポジトリで開発者のユーザー名が公開されるため。CI が `scripts/check-local-paths.sh` で検査する (手元でも `bash scripts/check-local-paths.sh` で実行できる))
 
 > ⚠️ このプラグインは実プロジェクトでの検証が未実施である。
