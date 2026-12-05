@@ -1,5 +1,10 @@
 # reqd
 
+> [!WARNING]
+> **reqd は退役した (2026-12-05)。このリポジトリは archive する。新しく使い始めないこと。**
+> 代わりに、aidd の `issue-implement` の曖昧さの3分類 (reqd の観点と severity を取り込んだ) と `design-doc`、superpowers の `brainstorming` を使う。経緯は chun-mura/aidd#362。
+> 以下は退役前の説明で、今後は更新しない。
+
 要件の元ネタ (メモ・GitHub Issue・対話の結果) を構造化された要件定義書に変換し、曖昧さを lint するプラグイン。Claude Code・Codex・Cursor で使える。
 
 **棲み分け**: process (発散・対話ヒアリング) は superpowers (brainstorming)、設計 = HOW は aidd (design-doc)、見積りは estimate、テスト設計は stdd。要件 = WHAT の形式化と品質検査が reqd。
